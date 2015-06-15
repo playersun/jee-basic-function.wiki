@@ -2,6 +2,11 @@ Welcome to the jee-basic-function wiki!
 
 
 ***
+### 2015-6-15
+参考[spring data jpa](http://docs.spring.io/spring-data/data-jpa/docs/current/reference/html/)中CrudRepository
+
+新增CrudDao，抽象出findById，insert，update，delete等方法
+
 
 ### 2015-6-6
 读取用户表的信息出现
