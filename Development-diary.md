@@ -2,6 +2,9 @@ Welcome to the jee-basic-function wiki!
 
 
 ***
+### 2015-10-13
+JUnit 测试的时候使用AbstractTransactionalJUnit4SpringContextTests会导致事务自动回滚。
+
 ### 2015-6-15
 tomcat 在server.xml 中 <Connector 中添加 URIEncoding="UTF-8" 
 解决Jqurey getJSON乱码问题
