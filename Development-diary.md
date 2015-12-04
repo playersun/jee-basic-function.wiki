@@ -2,6 +2,9 @@ Welcome to the jee-basic-function wiki!
 
 
 ***
+### 2015-12-4
+[批量修改已经提交的author和email](www.jianshu.com/p/b6add8187c06)
+
 ### 2015-10-13
 JUnit 测试的时候使用AbstractTransactionalJUnit4SpringContextTests会导致事务自动回滚。
 
